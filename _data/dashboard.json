@@ -1,15 +1,15 @@
 {
-  "totalViews": 368,
+  "totalViews": 411,
   "siteViews": {
-    "chessman": 116,
+    "chessman": 139,
     "executables": 17,
-    "exploringos": 107,
-    "learningresource": 56,
+    "exploringos": 111,
+    "learningresource": 63,
     "legacy": 47,
     "osjourney": 6,
-    "reversingbits": 19
+    "reversingbits": 28
   },
-  "githubFollowers": 0,
-  "lastUpdated": "2026-12-14T12:20:19.981Z",
+  "githubFollowers": 824,
+  "lastUpdated": "2026-12-14T18:14:45.848Z",
   "chartData": {}
 }
