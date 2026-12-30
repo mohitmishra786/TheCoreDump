@@ -1,8 +1,8 @@
 {
-  "totalViews": 283,
+  "totalViews": 275,
   "siteViews": {
     "chessman": 66,
-    "executables": 20,
+    "executables": 12,
     "exploringos": 69,
     "learningresource": 64,
     "legacy": 37,
@@ -10,6 +10,6 @@
     "reversingbits": 23
   },
   "githubFollowers": 0,
-  "lastUpdated": "2026-12-29T18:12:38.921Z",
+  "lastUpdated": "2026-12-30T00:29:46.048Z",
   "chartData": {}
 }
